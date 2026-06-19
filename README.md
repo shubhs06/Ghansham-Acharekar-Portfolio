@@ -2,6 +2,9 @@
 # Ghansham Anil Acharekar
 ### Trainee Java Developer | MERN Stack Developer 🚀
 
+📄 [Download my Portfolio (.docx)](Ghansham_Acharekar_Portfolio.docx)
+
+Trainee Java Developer | MERN Stack Developer
 📍 Kalva, Thane, Maharashtra, India  
 📧 [shamacharekar48@gmail.com](mailto:shamacharekar48@gmail.com) | 💼 [LinkedIn](https://linkedin.com/in/ghansham-acharekar-767016252) | 🛠️ [GitHub](https://github.com/shubhs06)
 
